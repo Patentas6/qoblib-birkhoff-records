@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pyo
+raw_instances/
+qoblib_tools/
+qoblib_pr_ready/
+*.log
